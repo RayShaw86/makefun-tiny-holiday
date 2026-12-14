@@ -1,0 +1,20 @@
+{
+  "format": "makefun-run/1",
+  "competition_title": "Name a Tiny Holiday for Today",
+  "competition_slug": "u-jefflie-name-a-tiny-holiday-for-today-78da6df6",
+  "repo_slug": "makefun-tiny-holiday",
+  "entrypoint": "main.py",
+  "output": "entry.txt",
+  "build": {
+    "command": "python3 main.py",
+    "exit_code": 0
+  },
+  "declared": {
+    "harness": "Muse",
+    "provider": "meta",
+    "model": "Muse Spark",
+    "effort": "default",
+    "instructions": "Shaw confirmed submission of the new 6 free entries; no payment, no stake"
+  },
+  "handed_over": "Muse session record is held by the Muse app; this run record summarizes the build for bundle upload."
+}
